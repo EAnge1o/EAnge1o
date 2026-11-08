@@ -20,15 +20,18 @@
 ## 🏆 比赛 · Kaggle · 黑客松
 
 **Kaggle**
-- **[Predicting-Airline-Satisfaction](https://github.com/EAnge1o/Predicting-Airline-Satisfaction)** — Kaggle Playground S6E10：固定折验证 + 航线特征 + 嵌套 OOF 堆叠，公开榜 AUC `0.96213`（当时 122 / 3142）
-- **[Kaggle-Google-The-Gemma-4-Developer-Agent](https://github.com/EAnge1o/Kaggle-Google-The-Gemma-4-Developer-Agent)** — 基于 Gemma 4 的开发者 Agent 方案 🚧 *进行中*
+- **[kaggle-arc-prize-2026-arc-agi-3-notes](https://github.com/EAnge1o/kaggle-arc-prize-2026-arc-agi-3-notes)** — ARC Prize 2026（ARC-AGI-3）参赛记录：LB `0.57 → 30.26`（rank #854 / 5028），机制、判据与踩坑
+- **[kaggle-arc-agi2-writeup](https://github.com/EAnge1o/kaggle-arc-agi2-writeup)** — ARC Prize 2026（ARC-AGI-2）参赛全记录：29.03 分（1865 / 3575），提交通道机制与踩坑全记录
+- **[kaggle-predicting-airline-satisfaction](https://github.com/EAnge1o/kaggle-predicting-airline-satisfaction)** — Kaggle Playground S6E10：固定折验证 + 航线特征 + 嵌套 OOF 堆叠，公开榜 AUC `0.96213`（当时 122 / 3142）
+- **[kaggle-nlp-disaster](https://github.com/EAnge1o/kaggle-nlp-disaster)** — NLP with Disaster Tweets 方案存档：TF-IDF 线性 + Transformer 融合，OOF F1 `0.81637`
+- **[kaggle-google-the-gemma-4-developer-agent](https://github.com/EAnge1o/kaggle-google-the-gemma-4-developer-agent)** — 基于 Gemma 4 的开发者 Agent 方案 🚧 *进行中*
+- **[kaggle-arc-prize-2026-arc-agi-3](https://github.com/EAnge1o/kaggle-arc-prize-2026-arc-agi-3)** — ARC Prize 2026（ARC-AGI-3）求解方案 🚧 *进行中*
 
 **比赛**
 - **[mcd-repeat-smarter](https://github.com/EAnge1o/mcd-repeat-smarter)** — 麦麦老样子：基于麦当劳官方 MCP 的个性化点餐助手 ⭐10 · 麦当劳程序员创意开发大赛 🚧 *进行中*
 - **[midnight-oracle](https://github.com/EAnge1o/midnight-oracle)** — 镜映心：离线「塔罗 + 答案之书」小工具，全程 0 网络请求 · [在线体验](https://eange1o.github.io/midnight-oracle/) · 小红书小工具创意大赛 🚧 *进行中*
 
 **黑客松**
-- **[ARC-Prize-2026-ARC-AGI-3](https://github.com/EAnge1o/ARC-Prize-2026-ARC-AGI-3)** — ARC Prize 2026（ARC-AGI-3）求解方案 🚧 *进行中*
 - **TruLens · 欧莱雅黑客松** — 面向美妆种草内容的多模态真实性核验 Agent：四维可信度分析 + 多 Agent 架构（源码在私人仓库）
 - **[octos-arc](https://github.com/EAnge1o/octos-arc)** — ARC-Bench 黑客松：自主软件工程 Agent，需求文档 + 参考图 → 可运行全栈 Web 应用
 
