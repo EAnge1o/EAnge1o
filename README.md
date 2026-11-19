@@ -37,6 +37,8 @@
 
 ## ⚙️ Nimbus 系列
 
+- **[nimbus-train](https://github.com/EAnge1o/nimbus-train)** — 🆕 纯 NumPy 的训练引擎：**手写反向传播，无 autograd**，LoRA / SFT / DPO 全套，导出即被 nimbus-infer 加载做 int8 量化推理（train it here, run it there）· 在笔记本 CPU 上 6.4 小时训出 4.9M 参数 TinyStories 模型，梯度与 torch autograd 对齐到 1e-9
+
 - **[nimbus-infer-rs](https://github.com/EAnge1o/nimbus-infer-rs)** — 纯 std 的 Rust LLM 推理引擎：手写 AVX2/FMA 内核，int4 解码吞吐 +85%
 - **[nimbus-infer](https://github.com/EAnge1o/nimbus-infer)** — 纯 NumPy 的 LLM 推理引擎：BPE / KV Cache / int8·int4 量化
 - **[nimbus-vm](https://github.com/EAnge1o/nimbus-vm)** — 字节码虚拟机，自带 mark-sweep GC
