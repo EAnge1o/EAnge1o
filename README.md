@@ -21,6 +21,7 @@
 
 **Kaggle**
 - **[kaggle-arc-prize-2026-arc-agi-3-notes](https://github.com/EAnge1o/kaggle-arc-prize-2026-arc-agi-3-notes)** — 🥈银牌 65th out of 4923 teams.
+- 华为开发者大赛前30
 - **[kaggle-arc-agi2-writeup](https://github.com/EAnge1o/kaggle-arc-agi2-writeup)** — ARC Prize 2026（ARC-AGI-2）参赛全记录：29.03 分（1865 / 3575），提交通道机制与踩坑全记录
 - **[kaggle-predicting-airline-satisfaction](https://github.com/EAnge1o/kaggle-predicting-airline-satisfaction)** — Kaggle Playground S6E10：固定折验证 + 航线特征 + 嵌套 OOF 堆叠，公开榜 AUC `0.96213`（当时 122 / 3142）
 - **[kaggle-nlp-disaster](https://github.com/EAnge1o/kaggle-nlp-disaster)** — NLP with Disaster Tweets 方案存档：TF-IDF 线性 + Transformer 融合，OOF F1 `0.81637`
