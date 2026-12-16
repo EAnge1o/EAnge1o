@@ -20,7 +20,8 @@
 ## 🏆 比赛 · Kaggle · 黑客松
 
 **Kaggle**
-- **[kaggle-arc-prize-2026-arc-agi-3-notes](https://github.com/EAnge1o/kaggle-arc-prize-2026-arc-agi-3-notes)** — 🥈银牌 65th out of 4923 teams.
+- **[kaggle-arc-prize-2026-arc-agi-3-notes](https://github.com/EAnge1o/kaggle-arc-prize-2026-arc-agi-3-notes)** — 🥈银牌 65th out of 4923 teams 1.3%
+- Enveda CASMI 2026 - Molecule ID From Mass Spectra-🥉铜牌  493rd out of 7275 teams 6.9%
 - 华为开发者大赛前30
 - **[kaggle-arc-agi2-writeup](https://github.com/EAnge1o/kaggle-arc-agi2-writeup)** — ARC Prize 2026（ARC-AGI-2）参赛全记录：29.03 分（1865 / 3575），提交通道机制与踩坑全记录
 - **[kaggle-predicting-airline-satisfaction](https://github.com/EAnge1o/kaggle-predicting-airline-satisfaction)** — Kaggle Playground S6E10：固定折验证 + 航线特征 + 嵌套 OOF 堆叠，公开榜 AUC `0.96213`（当时 122 / 3142）
