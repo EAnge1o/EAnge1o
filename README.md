@@ -26,7 +26,7 @@
 
 ### 🏆
 
-🥈 Kaggle ARC-AGI-3 — 65 / 4,923 · 🥉 CASMI 2026 — 493 / 7,275 · 华为开发者大赛 — Top 30
+Kaggle Expert🥈 算法竞赛 编程竞赛 开发者比赛 Hackthon lover
 
 ---
 
