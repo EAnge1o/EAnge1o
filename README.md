@@ -1,3 +1,9 @@
+<div align="center">
+  <a href="https://github.com/EAnge1o">
+    <img src="./assets/poster-pixel-neon.svg" alt="E'Angelo — pixel arcade GitHub profile" width="100%" />
+  </a>
+</div>
+
 <h3 align="center">E'Angelo</h3>
 
 <p align="center">
